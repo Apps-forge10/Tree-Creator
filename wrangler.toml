@@ -1,0 +1,11 @@
+name = "tree-view-creator"
+compatibility_date = "2025-04-01"
+pages_build_output_dir = "dist"
+
+[vars]
+APP_NAME = "Tree View Creator"
+
+# Optional production secret (never commit tokens here):
+#   npx wrangler pages secret put GITHUB_TOKEN
+# Local Functions development: copy `.dev.vars.example` to `.dev.vars`.
+

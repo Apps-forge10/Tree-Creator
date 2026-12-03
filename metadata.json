@@ -1,0 +1,6 @@
+{
+  "name": "Tree View Creator",
+  "description": "Interactive directory and file tree builder with drag-and-drop editing and HTML, SVG, Markdown, and JSON export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
